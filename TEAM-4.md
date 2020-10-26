@@ -16,7 +16,7 @@
 
 ## ERD
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/02498608-0a0d-428e-a867-0fde54888898/_2020-10-26__5.49.27.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/02498608-0a0d-428e-a867-0fde54888898/_2020-10-26__5.49.27.png)
+![_2020-10-26__5 49 27](https://user-images.githubusercontent.com/46799722/97156732-73dab100-17ba-11eb-98b6-975b021fed24.png)
 
 ## 그룹 회고
 
