@@ -2,8 +2,6 @@
 
 ## Member
 
----
-
 장준영 WEB
 
 장규영 WEB
@@ -16,21 +14,14 @@
 
 ## 스프린트 회의록
 
----
-
 ## ERD
-
----
 
 ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/02498608-0a0d-428e-a867-0fde54888898/_2020-10-26__5.49.27.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/02498608-0a0d-428e-a867-0fde54888898/_2020-10-26__5.49.27.png)
 
 ## 그룹 회고
 
----
-
 ## 브랜치 전략
 
----
 
 git-flow 기반의 브랜치 전략 채택
 
@@ -40,8 +31,6 @@ git-flow 기반의 브랜치 전략 채택
 - 3 lv: 기능 별 task 관리
 
 ## Ground Rule
-
----
 
 - 코드리뷰 방법
     - 주 1회 코드리뷰 in 줌 - 수요일 13시
@@ -94,7 +83,6 @@ git-flow 기반의 브랜치 전략 채택
 
 ## Backlog
 
----
 ### 이슈 트래커 백로그 0.0.0
 링크 : [https://docs.google.com/spreadsheets/d/1ICBlr6AFnKSkzpVQsYajE0_k_dBgLBnohmngdtfsJtw/edit#gid=0](https://docs.google.com/spreadsheets/d/1ICBlr6AFnKSkzpVQsYajE0_k_dBgLBnohmngdtfsJtw/edit#gid=0)
 
