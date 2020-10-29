@@ -26,15 +26,21 @@
 </details>
 <details>
   <summary><b>Week 2</b></summary>
-  <div markdown="2">
+  <div markdown="1">
     <ul>
+      <li>[Day 2]()</li>
+      <li>[Day 3]()</li>
+      <li>[Day 4]()</li>
     </ul>
   </div>
 </details>
 <details>
   <summary><b>Week 3</b></summary>
-  <div markdown="3">
+  <div markdown="1">
     <ul>
+      <li>[Day 2]()</li>
+      <li>[Day 3]()</li>
+      <li>[Day 4]()</li>
     </ul>
   </div>
 </details>
@@ -55,6 +61,9 @@
   <summary><b>Week 2</b></summary>
   <div markdown="1">
     <ul>
+      <li>[Day 2]()</li>
+      <li>[Day 3]()</li>
+      <li>[Day 4]()</li>
     </ul>
   </div>
 </details>
@@ -62,6 +71,9 @@
   <summary><b>Week 3</b></summary>
   <div markdown="1">
     <ul>
+      <li>[Day 2]()</li>
+      <li>[Day 3]()</li>
+      <li>[Day 4]()</li>
     </ul>
   </div>
 </details>
