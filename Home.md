@@ -29,11 +29,11 @@
 
 ## 📗 오늘 계획
 
-[10.27 계획](https://www.notion.so/10-27-4c7bda934ed0446786bc077dd0774d06)
+[10.27 계획](https://github.com/boostcamp-2020/IssueTracker-04/wiki/)
 
-[10.28 계획](https://www.notion.so/10-28-48ea046bea4845a8a148824ddc0a0be3)
+[10.28 계획](https://github.com/boostcamp-2020/IssueTracker-04/wiki/)
 
-[10.29 계획](https://www.notion.so/10-29-ac3915a6740840f59b96aafd32462534)
+[10.29 계획](https://github.com/boostcamp-2020/IssueTracker-04/wiki/)
 
 ## 📙 스크럼 회의록
 
