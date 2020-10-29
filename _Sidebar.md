@@ -13,10 +13,15 @@
 - [Day 4](https://github.com/boostcamp-2020/IssueTracker-04/wiki/DAY-4-SCRUM)
 
 ### 작업 내역
-> Week1
-  - [Day 2]()
-  - [Day 3]()
-  - [Day 4]()
+
+<details>
+  <summary><b>Week 1</b></summary>
+  <div markdown="1">
+    <ul>[Day 2]()</ul>
+    <ul>[Day 3]()</ul>
+    <ul>[Day 4]()</ul>
+  </div>
+</details>
 
 ### 계획
 > Week1
