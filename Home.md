@@ -77,20 +77,7 @@
 
 ## 🌴 브랜치 전략
 
----
-
-git-flow 기반의 브랜치 전략 채택
-
-- 0 lv: master
-    - 통합을 위한 최상위 브랜치
-- 1 lv: Client, Server, IOS
-    - 각 브랜치가 git-flow 전략의 master 처럼 동작
-    - develop branch에 feature branch를 통합하며 개발 진행
-    - release branch를 두어 배포 버젼을 관리하며 개발 진행
-- 2 lv: 뷰 페이지 별 branch
-- 3 lv: 뷰 하위 feature branch
-
-![스크린샷 2020-10-29 오후 8 29 44](https://user-images.githubusercontent.com/46099115/97562798-8efd2900-1a25-11eb-82e5-7fb94746bb44.png)
+[브랜치 전략](https://github.com/boostcamp-2020/IssueTracker-04/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 
 
 ## 🚥 Ground Rule
