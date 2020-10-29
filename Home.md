@@ -27,21 +27,35 @@
 
 [Zigje9 - Overview](https://github.com/Zigje9)
 
+## 🗂 Backlog
+
+[Backlog](https://docs.google.com/spreadsheets/d/1ICBlr6AFnKSkzpVQsYajE0_k_dBgLBnohmngdtfsJtw/edit#gid=0)
+
+## 🤝 API
+
+[API 명세서](https://github.com/boostcamp-2020/IssueTracker-04/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
+
+## 🔑 데이터 베이스
+
+[데이터 베이스](https://github.com/boostcamp-2020/IssueTracker-04/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4)
+
+## 🌴 브랜치 전략
+
+[브랜치 전략](https://github.com/boostcamp-2020/IssueTracker-04/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+
+## 🚥 Ground Rule
+
+[Ground Rule](https://github.com/boostcamp-2020/IssueTracker-04/wiki/Ground-Rule)
+
+## ✍️ 그룹 회고
+
+[Week1 그룹회고](https://)
+
+## 📁 공유 노트
+
 ## 📗 오늘 계획
 
-[10.27 계획](https://github.com/boostcamp-2020/IssueTracker-04/wiki/)
-
-[10.28 계획](https://github.com/boostcamp-2020/IssueTracker-04/wiki/)
-
-[10.29 계획](https://github.com/boostcamp-2020/IssueTracker-04/wiki/)
-
 ## 📙 스크럼 회의록
-
-[10/27 DAY 2](https://www.notion.so/10-27-DAY-2-f86d846018e64a2599a48e3847be5fba)
-
-[10/28 DAY 3](https://www.notion.so/10-28-DAY-3-bd32e41b708d4c8d83b17d6c63401c5e)
-
-[10/29 DAY 4](https://www.notion.so/10-29-DAY-4-2060605ec5064b8f9ef1e330e28b3fa5)
 
 ## 🏅 프로젝트
 
@@ -52,32 +66,3 @@
 [WEB 작업 내역](https://)
 
 [IOS 작업 내역](https://)
-
-## 🤝 API
-
-[API 명세서](https://github.com/boostcamp-2020/IssueTracker-04/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
-
-[이슈 트래커 백로그 0.0.0](https://docs.google.com/spreadsheets/d/1ICBlr6AFnKSkzpVQsYajE0_k_dBgLBnohmngdtfsJtw/edit#gid=1288962717)
-
-## ✍️ 그룹 회고
-
-[1](https://www.notion.so/1-446c1f575c294910983384f2b1f84c03)
-
-## 🌴 브랜치 전략
-
-[브랜치 전략](https://github.com/boostcamp-2020/IssueTracker-04/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
-
-
-## 🚥 Ground Rule
-
-[Ground Rule](https://github.com/boostcamp-2020/IssueTracker-04/wiki/Ground-Rule)
-
-## 🗂 Backlog
-
-[Backlog](https://docs.google.com/spreadsheets/d/1ICBlr6AFnKSkzpVQsYajE0_k_dBgLBnohmngdtfsJtw/edit#gid=0)
-
-## 📁 공유 노트
-
-## 🔑 데이터 베이스
-
-[데이터 베이스](https://github.com/boostcamp-2020/IssueTracker-04/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4)
