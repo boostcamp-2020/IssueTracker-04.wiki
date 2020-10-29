@@ -29,9 +29,13 @@
 
 ## 🏅 프로젝트
 
-**`작업내역`매일 매일 작성하기**
+### WEB
 
-[WEB 요구사항 분석](https://www.notion.so/WEB-cdab6e56c4c64fd1a51822f4fd6d446a)
+- 배포링크: 
+
+### IOS
+
+- 시연 이미지: 
 
 ## 🗂 Backlog
 
