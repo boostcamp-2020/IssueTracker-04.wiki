@@ -6,7 +6,7 @@
 - [DB]()
 - [브랜치 전략]()
 - [커밋 템플릿]()
-- [그라운드 룰]()
+- [그라운드 룰](https://github.com/boostcamp-2020/IssueTracker-04/wiki/Ground-Rule)
 
 ### 데일리 스크럼
 - [Day 2](https://github.com/boostcamp-2020/IssueTracker-04/wiki/DAY-2-SCRUM)
