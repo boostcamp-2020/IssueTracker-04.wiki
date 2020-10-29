@@ -3,13 +3,9 @@
 
 ## 🛎 Repository
 
----
-
 [boostcamp-2020/IssueTracker-04](https://github.com/boostcamp-2020/IssueTracker-04)
 
 ## 🏆 Member
-
----
 
 장준영 J176 JunYoung7 
 
@@ -33,8 +29,6 @@
 
 ## 📗 오늘 계획
 
----
-
 [10.27 계획](https://www.notion.so/10-27-4c7bda934ed0446786bc077dd0774d06)
 
 [10.28 계획](https://www.notion.so/10-28-48ea046bea4845a8a148824ddc0a0be3)
@@ -42,8 +36,6 @@
 [10.29 계획](https://www.notion.so/10-29-ac3915a6740840f59b96aafd32462534)
 
 ## 📙 스크럼 회의록
-
----
 
 [10/27 DAY 2](https://www.notion.so/10-27-DAY-2-f86d846018e64a2599a48e3847be5fba)
 
@@ -53,8 +45,6 @@
 
 ## 🏅 프로젝트
 
----
-
 **`작업내역`매일 매일 작성하기**
 
 [WEB 요구사항 분석](https://www.notion.so/WEB-cdab6e56c4c64fd1a51822f4fd6d446a)
@@ -63,15 +53,11 @@
 
 ## 🤝 API
 
----
-
-[API](https://www.notion.so/API-22a562e8e5994fa79a1b8ca8624e3abd)
+[API 명세서](https://github.com/boostcamp-2020/IssueTracker-04/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 [이슈 트래커 백로그 0.0.0](https://docs.google.com/spreadsheets/d/1ICBlr6AFnKSkzpVQsYajE0_k_dBgLBnohmngdtfsJtw/edit#gid=1288962717)
 
 ## ✍️ 그룹 회고
-
----
 
 [1](https://www.notion.so/1-446c1f575c294910983384f2b1f84c03)
 
