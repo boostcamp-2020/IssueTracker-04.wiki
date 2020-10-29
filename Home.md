@@ -68,22 +68,14 @@
 
 ## 🚥 Ground Rule
 
-[Ground Rule](http://)
+[Ground Rule](https://github.com/boostcamp-2020/IssueTracker-04/wiki/Ground-Rule)
 
 ## 🗂 Backlog
 
-[Backlog](http://)
+[Backlog](https://docs.google.com/spreadsheets/d/1ICBlr6AFnKSkzpVQsYajE0_k_dBgLBnohmngdtfsJtw/edit#gid=0)
 
 ## 📁 공유 노트
-
----
-
-[1](https://www.notion.so/1-a4a148490514462da0a70b66386360b6)
 
 ## 🔑 데이터 베이스
 
 [데이터 베이스](https://github.com/boostcamp-2020/IssueTracker-04/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4)
-
-### ERD
-
-![스크린샷 2020-10-29 오후 8 28 04](https://user-images.githubusercontent.com/46099115/97562667-58bfa980-1a25-11eb-8bb6-86316fb29fbb.png)
