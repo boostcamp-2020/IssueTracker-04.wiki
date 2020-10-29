@@ -3,6 +3,9 @@
 ### 문서
 - [BackLog](https://docs.google.com/spreadsheets/d/1ICBlr6AFnKSkzpVQsYajE0_k_dBgLBnohmngdtfsJtw/edit#gid=0)
 - [API 명세서](https://github.com/boostcamp-2020/IssueTracker-04/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
+- [DB]()
+- [브랜치 전략]()
+- [Ground Rule]()
 
 ### 데일리 스크럼
 - [Day 2](https://github.com/boostcamp-2020/IssueTracker-04/wiki/DAY-2-SCRUM)
