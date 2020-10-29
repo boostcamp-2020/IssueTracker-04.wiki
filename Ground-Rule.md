@@ -3,7 +3,10 @@
     - 주 1회 코드리뷰 in 줌 - 수요일 13시
     - 깃헙을 통한 상시 리뷰 (PR 보낼때 리뷰어 선정)
 
+<br>
+
 - 코딩 컨벤션
+
     - IOS
 
          기본적으로 [Swift style guide](https://github.com/github/swift-style-guide) 를 채택하여 코드를 작성한다.
@@ -13,18 +16,25 @@
     - WEB
         - ESLint
         - Prettier
+<br>
 
 - CI 도구 선택 및 운영
     - Travis CI 를 깃헙과 연동하여 사용
 
     [Travis CI - Test and Deploy Your Code with Confidence](https://travis-ci.org/)
 
+<br>
+
 - 이슈관리
     - 주 마다 마일스톤으로 이슈 관리
+
+<br>
 
 - 짝 프로그래밍
     - 주 1회 이상 모든 인원이 참여한다.
     - LiveShare? VSCode?
+
+<br>
 
 - 팀 규칙
     - 19시까지 PR 보내기를 권장한다.
