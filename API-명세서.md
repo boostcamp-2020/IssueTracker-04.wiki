@@ -64,10 +64,10 @@
 			"user_img": String
 		},]				
 		"labels" : [{
-									"il_relation_no":Int,		
-									"label_no":	Int,	
-									"label_title":	String,		
-									"label_color":	String	
+				"il_relation_no":Int,		
+				"label_no":	Int,	
+				"label_title":	String,		
+				"label_color":	String	
 								},]
 		 },]
 }
@@ -103,10 +103,10 @@
     			"user_img": String
     		},]				
     		"labels" : [{
-    									"il_relation_no":Int,		
-    									"label_no":	Int,	
-    									"label_title":	String,		
-    									"label_color":	String	
+    				"il_relation_no":Int,		
+    				"label_no":	Int,	
+    				"label_title":	String,		
+    				"label_color":	String	
     								},]
     		 },]
     }
@@ -159,10 +159,10 @@
 			"user_img": String
 		},]				
 		"labels" : [{
-									"il_relation_no":Int,		
-									"label_no":	Int,	
-									"label_title":	String,		
-									"label_color":	String	
+				"il_relation_no":Int,		
+				"label_no":	Int,	
+				"label_title":	String,		
+				"label_color":	String	
 								},],
 		"comments": [{
 			"comment_no": Int,
