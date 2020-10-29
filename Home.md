@@ -49,7 +49,9 @@
 
 [WEB 요구사항 분석](https://www.notion.so/WEB-cdab6e56c4c64fd1a51822f4fd6d446a)
 
-[WEB 작업 내역](https://www.notion.so/WEB-37d95e6f902646a7839f41c4e182e0b4)
+[WEB 작업 내역](https://)
+
+[IOS 작업 내역](https://)
 
 ## 🤝 API
 
