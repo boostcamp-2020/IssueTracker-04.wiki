@@ -3,7 +3,7 @@
 ### 문서
 - [BackLog](https://docs.google.com/spreadsheets/d/1ICBlr6AFnKSkzpVQsYajE0_k_dBgLBnohmngdtfsJtw/edit#gid=0)
 - [API 명세서](https://github.com/boostcamp-2020/IssueTracker-04/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
-- [DB]()
+- [DB](https://github.com/boostcamp-2020/IssueTracker-04/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4)
 - [브랜치 전략]()
 - [커밋 템플릿]()
 - [그라운드 룰](https://github.com/boostcamp-2020/IssueTracker-04/wiki/Ground-Rule)
