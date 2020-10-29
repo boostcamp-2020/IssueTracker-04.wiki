@@ -82,7 +82,7 @@
 
 ## 🔑 데이터 베이스
 
----
+[데이터 베이스](https://github.com/boostcamp-2020/IssueTracker-04/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4)
 
 ### ERD
 
