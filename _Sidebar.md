@@ -2,8 +2,8 @@
 
 ### 데일리 스크럼
 - [Day 2](https://github.com/boostcamp-2020/IssueTracker-04/wiki/DAY-2-SCRUM)
-- [Day 3]()
-- [Day 4]()
+- [Day 3](https://github.com/boostcamp-2020/IssueTracker-04/wiki/DAY-3-SCRUM)
+- [Day 4](https://github.com/boostcamp-2020/IssueTracker-04/wiki/DAY-4-SCRUM)
 
 ### 데일리 회의록
 - [Day 2]()
