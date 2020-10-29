@@ -33,10 +33,6 @@
 
 [WEB 요구사항 분석](https://www.notion.so/WEB-cdab6e56c4c64fd1a51822f4fd6d446a)
 
-[WEB 작업 내역](https://)
-
-[IOS 작업 내역](https://)
-
 ## 🗂 Backlog
 
 [Backlog](https://docs.google.com/spreadsheets/d/1ICBlr6AFnKSkzpVQsYajE0_k_dBgLBnohmngdtfsJtw/edit#gid=0)
@@ -60,9 +56,3 @@
 ## ✍️ 그룹 회고
 
 [Week1 그룹회고](https://)
-
-## 📁 공유 노트
-
-## 📗 오늘 계획
-
-## 📙 스크럼 회의록
