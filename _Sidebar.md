@@ -18,9 +18,9 @@
   <summary><b>Week 1</b></summary>
   <div markdown="1">
     <ul>
-      <li>[Day 2](http://)</li>
-      <li>[Day 3](http://)</li>
-      <li>[Day 4](http://)</li>
+      <li><a href="http://">Day 2</li>
+      <li><a href="http://">Day 3</li>
+      <li><a href="http://">Day 4</li>
     </ul>
   </div>
 </details>
@@ -28,9 +28,9 @@
   <summary><b>Week 2</b></summary>
   <div markdown="1">
     <ul>
-      <li>[Day 2](http://)</li>
-      <li>[Day 3](http://)</li>
-      <li>[Day 4](http://)</li>
+      <li><a href="http://">Day 1</li>
+      <li><a href="http://">Day 2</li>
+      <li><a href="http://">Day 3</li>
     </ul>
   </div>
 </details>
@@ -38,9 +38,9 @@
   <summary><b>Week 3</b></summary>
   <div markdown="1">
     <ul>
-      <li>[Day 2](http://)</li>
-      <li>[Day 3](http://)</li>
-      <li>[Day 4](http://)</li>
+      <li><a href="http://">Day 1</li>
+      <li><a href="http://">Day 2</li>
+      <li><a href="http://">Day 3</li>
     </ul>
   </div>
 </details>
@@ -51,9 +51,9 @@
   <summary><b>Week 1</b></summary>
   <div markdown="1">
     <ul>
-      <li>[Day 2](http://)</li>
-      <li>[Day 3](http://)</li>
-      <li>[Day 4](http://)</li>
+      <li><a href="http://">Day 2</li>
+      <li><a href="http://">Day 3</li>
+      <li><a href="http://">Day 4</li>
     </ul>
   </div>
 </details>
@@ -61,9 +61,9 @@
   <summary><b>Week 2</b></summary>
   <div markdown="1">
     <ul>
-      <li>[Day 2](http://)</li>
-      <li>[Day 3](http://)</li>
-      <li>[Day 4](http://)</li>
+      <li><a href="http://">Day 1</li>
+      <li><a href="http://">Day 2</li>
+      <li><a href="http://">Day 3</li>
     </ul>
   </div>
 </details>
@@ -71,9 +71,9 @@
   <summary><b>Week 3</b></summary>
   <div markdown="1">
     <ul>
-      <li>[Day 2](http://)</li>
-      <li>[Day 3](http://)</li>
-      <li>[Day 4](http://)</li>
+      <li><a href="http://">Day 1</li>
+      <li><a href="http://">Day 2</li>
+      <li><a href="http://">Day 3</li>
     </ul>
   </div>
 </details>
