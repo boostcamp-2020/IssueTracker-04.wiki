@@ -13,7 +13,7 @@
 - [Day 4](https://github.com/boostcamp-2020/IssueTracker-04/wiki/DAY-4-SCRUM)
 
 ### 작업 내역
-"
+
 <details>
   <summary><b>Week 1 WEB</b></summary>
   <div markdown="1">
