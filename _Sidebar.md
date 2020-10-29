@@ -1,6 +1,7 @@
 ## 기획서
 
 ### 문서
+- [BackLog](https://docs.google.com/spreadsheets/d/1ICBlr6AFnKSkzpVQsYajE0_k_dBgLBnohmngdtfsJtw/edit#gid=0)
 - [API 명세서](https://github.com/boostcamp-2020/IssueTracker-04/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ### 데일리 스크럼
