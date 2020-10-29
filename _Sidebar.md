@@ -76,39 +76,6 @@
   </div>
 </details>
 
-### 계획
-
-<details>
-  <summary><b>Week 1</b></summary>
-  <div markdown="1">
-    <ul>
-      <li><a href="http://">Day 2</li>
-      <li><a href="http://">Day 3</li>
-      <li><a href="http://">Day 4</li>
-    </ul>
-  </div>
-</details>
-<details>
-  <summary><b>Week 2</b></summary>
-  <div markdown="1">
-    <ul>
-      <li><a href="http://">Day 1</li>
-      <li><a href="http://">Day 2</li>
-      <li><a href="http://">Day 3</li>
-    </ul>
-  </div>
-</details>
-<details>
-  <summary><b>Week 3</b></summary>
-  <div markdown="1">
-    <ul>
-      <li><a href="http://">Day 1</li>
-      <li><a href="http://">Day 2</li>
-      <li><a href="http://">Day 3</li>
-    </ul>
-  </div>
-</details>
-
 ### 회고
 - [Week 1](http://)
 - [Week 2](http://)
