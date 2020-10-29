@@ -13,6 +13,11 @@
 - [Day 3](https://github.com/boostcamp-2020/IssueTracker-04/wiki/DAY-3-SCRUM)
 - [Day 4](https://github.com/boostcamp-2020/IssueTracker-04/wiki/DAY-4-SCRUM)
 
+### 작업 내역
+- [Day 2]()
+- [Day 3]()
+- [Day 4]()
+
 ### 계획
 - [Day 2]()
 - [Day 3]()
