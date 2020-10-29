@@ -18,9 +18,9 @@
   <summary><b>Week 1</b></summary>
   <div markdown="1">
     <ul>
-      <li>[Day 2]()</li>
-      <li>[Day 3]()</li>
-      <li>[Day 4]()</li>
+      <li>[Day 2](http://)</li>
+      <li>[Day 3](http://)</li>
+      <li>[Day 4](http://)</li>
     </ul>
   </div>
 </details>
@@ -28,9 +28,9 @@
   <summary><b>Week 2</b></summary>
   <div markdown="1">
     <ul>
-      <li>[Day 2]()</li>
-      <li>[Day 3]()</li>
-      <li>[Day 4]()</li>
+      <li>[Day 2](http://)</li>
+      <li>[Day 3](http://)</li>
+      <li>[Day 4](http://)</li>
     </ul>
   </div>
 </details>
@@ -38,9 +38,9 @@
   <summary><b>Week 3</b></summary>
   <div markdown="1">
     <ul>
-      <li>[Day 2]()</li>
-      <li>[Day 3]()</li>
-      <li>[Day 4]()</li>
+      <li>[Day 2](http://)</li>
+      <li>[Day 3](http://)</li>
+      <li>[Day 4](http://)</li>
     </ul>
   </div>
 </details>
@@ -51,9 +51,9 @@
   <summary><b>Week 1</b></summary>
   <div markdown="1">
     <ul>
-      <li>[Day 2]()</li>
-      <li>[Day 3]()</li>
-      <li>[Day 4]()</li>
+      <li>[Day 2](http://)</li>
+      <li>[Day 3](http://)</li>
+      <li>[Day 4](http://)</li>
     </ul>
   </div>
 </details>
@@ -61,9 +61,9 @@
   <summary><b>Week 2</b></summary>
   <div markdown="1">
     <ul>
-      <li>[Day 2]()</li>
-      <li>[Day 3]()</li>
-      <li>[Day 4]()</li>
+      <li>[Day 2](http://)</li>
+      <li>[Day 3](http://)</li>
+      <li>[Day 4](http://)</li>
     </ul>
   </div>
 </details>
@@ -71,14 +71,14 @@
   <summary><b>Week 3</b></summary>
   <div markdown="1">
     <ul>
-      <li>[Day 2]()</li>
-      <li>[Day 3]()</li>
-      <li>[Day 4]()</li>
+      <li>[Day 2](http://)</li>
+      <li>[Day 3](http://)</li>
+      <li>[Day 4](http://)</li>
     </ul>
   </div>
 </details>
 
 ### 회고
-- [Week 1]()
-- [Week 2]()
-- [Week 3]()
+- [Week 1](http://)
+- [Week 2](http://)
+- [Week 3](http://)
