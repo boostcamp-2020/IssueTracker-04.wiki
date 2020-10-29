@@ -26,14 +26,14 @@
 </details>
 <details>
   <summary><b>Week 2</b></summary>
-  <div markdown="1">
+  <div markdown="2">
     <ul>
     </ul>
   </div>
 </details>
 <details>
   <summary><b>Week 3</b></summary>
-  <div markdown="1">
+  <div markdown="3">
     <ul>
     </ul>
   </div>
