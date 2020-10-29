@@ -13,13 +13,13 @@
 - [Day 4](https://github.com/boostcamp-2020/IssueTracker-04/wiki/DAY-4-SCRUM)
 
 ### 작업 내역
-
+"
 <details>
   <summary><b>Week 1 WEB</b></summary>
   <div markdown="1">
     <ul>
-      <li><a href="https://github.com/boostcamp-2020/IssueTracker-04/wiki/week1-%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD-day2-web">Day 2</li>
-      <li><a href="https://github.com/boostcamp-2020/IssueTracker-04/wiki/%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD-day3-web">Day 3</li>
+      <li><a href="https://github.com/boostcamp-2020/IssueTracker-04/wiki/%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD-Week1-Day-2-Web">Day 2</li>
+      <li><a href="https://github.com/boostcamp-2020/IssueTracker-04/wiki/%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD-Week1-Day-3-Web">Day 3</li>
       <li><a href="https://github.com/boostcamp-2020/IssueTracker-04/wiki/%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD-Week1-Day-4-Web">Day 4</li>
     </ul>
   </div>
