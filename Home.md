@@ -113,4 +113,4 @@ git-flow 기반의 브랜치 전략 채택
 
 ### ERD
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fa466eb9-60ec-4124-829d-23b904a0612a/_2020-10-28__10.34.22.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fa466eb9-60ec-4124-829d-23b904a0612a/_2020-10-28__10.34.22.png)
+![스크린샷 2020-10-29 오후 8 28 04](https://user-images.githubusercontent.com/46099115/97562667-58bfa980-1a25-11eb-8bb6-86316fb29fbb.png)
