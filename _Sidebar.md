@@ -17,17 +17,40 @@
 <details>
   <summary><b>Week 1</b></summary>
   <div markdown="1">
-    <ul>[Day 2]()</ul>
-    <ul>[Day 3]()</ul>
-    <ul>[Day 4]()</ul>
+    <ul>
+      <li>[Day 2]()</li>
+      <li>[Day 3]()</li>
+      <li>[Day 4]()</li>
+    </ul>
+  </div>
+</details>
+<details>
+  <summary><b>Week 2</b></summary>
+  <div markdown="1">
+    <ul>
+    </ul>
+  </div>
+</details>
+<details>
+  <summary><b>Week 3</b></summary>
+  <div markdown="1">
+    <ul>
+    </ul>
   </div>
 </details>
 
 ### 계획
-> Week1
-  - [Day 2]()
-  - [Day 3]()
-  - [Day 4]()
+
+<details>
+  <summary><b>Week 1</b></summary>
+  <div markdown="1">
+    <ul>
+      <li>[Day 2]()</li>
+      <li>[Day 3]()</li>
+      <li>[Day 4]()</li>
+    </ul>
+  </div>
+</details>
 
 ### 회고
 - [Week 1]()
