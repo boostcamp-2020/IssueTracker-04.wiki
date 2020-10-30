@@ -1,12 +1,15 @@
+- 짝 프로그래밍
+    - 주 1회 이상 모든 인원이 참여한다.
+    - LiveShare? VSCode?
 
 - 코드리뷰 방법
     - 주 1회 코드리뷰 in 줌 - 수요일 13시
     - 깃헙을 통한 상시 리뷰 (PR 보낼때 리뷰어 선정)
 
-<br>
+- ☕️ 티 타임 및 회의 (18:30)
+    - 공통적으로 회의 할 내용이나 티 타임을 한다.
 
 - 코딩 컨벤션
-
     - IOS
 
          기본적으로 [Swift style guide](https://github.com/github/swift-style-guide) 를 채택하여 코드를 작성한다.
@@ -16,25 +19,17 @@
     - WEB
         - ESLint
         - Prettier
-<br>
 
 - CI 도구 선택 및 운영
     - Travis CI 를 깃헙과 연동하여 사용
 
     [Travis CI - Test and Deploy Your Code with Confidence](https://travis-ci.org/)
 
-<br>
-
 - 이슈관리
     - 주 마다 마일스톤으로 이슈 관리
 
-<br>
-
-- 짝 프로그래밍
-    - 주 1회 이상 모든 인원이 참여한다.
-    - LiveShare? VSCode?
-
-<br>
+- PR Rule
+    - ios, client, server branch 는 리뷰어를 등록하여 특정 인원 이상 승인 시 merge 한다.
 
 - 팀 규칙
     - 19시까지 PR 보내기를 권장한다.
@@ -88,5 +83,3 @@
     - PR 메시지 양식
         - 예시: [https://github.com/boostcamp-2020/swift-w2-pokergame/pull/64](https://github.com/boostcamp-2020/swift-w2-pokergame/pull/64)
         - 예시2: [https://github.com/boostcamp-2020/swift-w2-pokergame/pull/91](https://github.com/boostcamp-2020/swift-w2-pokergame/pull/91)
-    - ☕️ 티 타임 및 회의 (18:30)
-        - 공통적으로 회의 할 내용이나 티 타임을 한다.
