@@ -80,6 +80,4 @@
 
             [좋은 커밋 메시지를 작성하기 위한 커밋 템플릿 만들어보기](https://junwoo45.github.io/2020-02-06-commit_template/)
 
-    - PR 메시지 양식
-        - 예시: [https://github.com/boostcamp-2020/swift-w2-pokergame/pull/64](https://github.com/boostcamp-2020/swift-w2-pokergame/pull/64)
-        - 예시2: [https://github.com/boostcamp-2020/swift-w2-pokergame/pull/91](https://github.com/boostcamp-2020/swift-w2-pokergame/pull/91)
+   
