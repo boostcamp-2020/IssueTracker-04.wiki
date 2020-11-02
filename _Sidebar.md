@@ -68,7 +68,7 @@
   <summary><b>Week 2 WEB</b></summary>
   <div markdown="1">
     <ul>
-      <li><a href="http://">Day 1</li>
+      <li><a href="https://github.com/boostcamp-2020/IssueTracker-04/wiki/%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD-Week-2-Day-1-Web">Day 1</li>
       <li><a href="http://">Day 2</li>
       <li><a href="http://">Day 3</li>
     </ul>
