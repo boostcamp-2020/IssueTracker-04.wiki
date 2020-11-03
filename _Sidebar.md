@@ -24,7 +24,7 @@
   <summary><b>Week 2</b></summary>
   <div markdown="1">
     <ul>
-      <li><a href="https://github.com/boostcamp-2020/IssueTracker-04/wiki/%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD-Week1-Day-2-Web">Day 2</li>
+      <li><a href="https://github.com/boostcamp-2020/IssueTracker-04/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-Week-2-Day-2">Day 2</li>
       <li><a href="https://github.com/boostcamp-2020/IssueTracker-04/wiki/%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD-Week1-Day-3-Web">Day 3</li>
       <li><a href="https://github.com/boostcamp-2020/IssueTracker-04/wiki/%EC%9E%91%EC%97%85%EB%82%B4%EC%97%AD-Week1-Day-4-Web">Day 4</li>
     </ul>
