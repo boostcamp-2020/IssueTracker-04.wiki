@@ -108,9 +108,9 @@
 </details>
 
 ### 피어세션
--[Week 1](https://github.com/boostcamp-2020/IssueTracker-04/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-Week-1)
--[Week 2 IOS](https://github.com/boostcamp-2020/IssueTracker-04/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-Week-2-IOS)
--[Week 2 WEB]()
+- [Week 1](https://github.com/boostcamp-2020/IssueTracker-04/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-Week-1)
+- [Week 2 IOS](https://github.com/boostcamp-2020/IssueTracker-04/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-Week-2-IOS)
+- [Week 2 WEB]()
 
 ### 회고
 - [Week 1](https://github.com/boostcamp-2020/IssueTracker-04/wiki/%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0-Week-1)
