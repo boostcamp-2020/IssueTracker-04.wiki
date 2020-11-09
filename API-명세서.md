@@ -1,3 +1,7 @@
+### 2020년 11.9일 (월) 수정
+Swagger API를 이용하여 명세서를 작성중 입니다
+링크 : https://app.swaggerhub.com/apis/Zigje9/IssueTracker/1.0.0#/label/post_api_label
+
 - 이미지 업로드
 
     URI : [http://localhost:3000/api/](http://localhost:3000/api/user)img/upload
